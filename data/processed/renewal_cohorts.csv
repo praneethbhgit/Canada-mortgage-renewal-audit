@@ -1,0 +1,7 @@
+cohort,vintage,original_rate_pct,renewal_year,renewal_rate_pct,estimated_share_of_portfolio_pct,representative_remaining_balance_cad,amortization_years_remaining,est_payment_shock_pct,est_payment_shock_cad_monthly
+Pandemic ultra-low,2020-2021,2.0,2026,4.34,22.0,293270.0,20,23.04,341.61
+Pre-pandemic,2019,3.0,2024,5.2,14.0,293270.0,20,20.64,335.2
+Hiking era,2022,4.5,2027,3.9,13.0,293270.0,20,-4.97,-91.86
+Peak-rate,2023,5.25,2028,3.75,11.0,293270.0,20,-11.82,-232.59
+Post-peak fixed,2024-2025,4.1,2029,3.6,18.0,293270.0,20,-4.22,-75.37
+Other / long-amortization,various,3.5,2027,4.0,22.0,293270.0,20,4.42,75.03

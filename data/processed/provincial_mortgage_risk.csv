@@ -1,0 +1,7 @@
+region,market,avg_outstanding_balance_cad,balance_source,est_payment_shock_pct,est_payment_shock_cad_monthly,delinquency_60dpd_q2_2026_pct,delinquency_yoy_bps_change_q2_2026,delinquency_90dpd_sep_2026_pct,risk_trajectory
+ontario_gtha,Ontario (GTHA),350000.0,estimated_benchmark,23.04,407.69,0.32,6,0.36,Deteriorating - approaching 2008 levels
+bc_vancouver,British Columbia (Vancouver),380000.0,estimated_benchmark,23.04,442.63,0.27,4,0.28,Deteriorating - elevated stress
+quebec_montreal,Quebec (Montreal),210000.0,estimated_benchmark,23.04,244.61,0.22,0,0.19,Stable
+alberta_calgary,Alberta (Calgary),260000.0,estimated_benchmark,23.04,302.85,0.31,-1,0.29,Improving
+atlantic,Atlantic Canada,170000.0,estimated_benchmark,23.04,198.02,0.28,1,0.31,Stable to slightly rising
+national,National Average,293270.0,verified_transunion,23.04,341.61,0.29,3,0.31,Rising from low base
